@@ -1,0 +1,6 @@
+{
+  "name": "CircuitForge",
+  "description": "CircuitForge 3D Workbench — Android electronics circuit generator with 3D breadboard/perfboard viewer, schematic, SPICE netlist, tone simulation, ERC, BOM, and step-by-step build guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
