@@ -21,13 +21,15 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
 
       - name: Accept Android SDK licenses & install SDK 36
         shell: bash
         run: |
           mkdir -p "$ANDROID_HOME/licenses"
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
-          sdkmanager "platform-tools" "build-tools;36.0.0" || true
+          sdkmanager "build-tools;36.0.0" || true
           sdkmanager "platforms;android-36.1" || sdkmanager "platforms;android-36" || true
 
       - name: Set up Gradle 9.3.1
